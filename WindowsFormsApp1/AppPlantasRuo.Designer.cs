@@ -29,12 +29,12 @@
         private void InitializeComponent()
         {
             this.PictureboxPlantas = new System.Windows.Forms.PictureBox();
-            this.dataGridView1 = new System.Windows.Forms.DataGridView();
+            this.Datos = new System.Windows.Forms.DataGridView();
             this.RUO = new System.Windows.Forms.Label();
             this.agregarApp = new System.Windows.Forms.Label();
             this.Modificar2 = new System.Windows.Forms.Label();
             ((System.ComponentModel.ISupportInitialize)(this.PictureboxPlantas)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.Datos)).BeginInit();
             this.SuspendLayout();
             // 
             // PictureboxPlantas
@@ -46,17 +46,18 @@
             this.PictureboxPlantas.TabIndex = 0;
             this.PictureboxPlantas.TabStop = false;
             // 
-            // dataGridView1
+            // Datos
             // 
-            this.dataGridView1.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dataGridView1.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
-            this.dataGridView1.Location = new System.Drawing.Point(24, 113);
-            this.dataGridView1.MultiSelect = false;
-            this.dataGridView1.Name = "dataGridView1";
-            this.dataGridView1.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.dataGridView1.Size = new System.Drawing.Size(409, 150);
-            this.dataGridView1.TabIndex = 1;
-            this.dataGridView1.SelectionChanged += new System.EventHandler(this.dataGridView1_SelectionChanged);
+            this.Datos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.Datos.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
+            this.Datos.Location = new System.Drawing.Point(24, 113);
+            this.Datos.MultiSelect = false;
+            this.Datos.Name = "Datos";
+            this.Datos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            this.Datos.Size = new System.Drawing.Size(409, 150);
+            this.Datos.TabIndex = 1;
+            this.Datos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
+            this.Datos.SelectionChanged += new System.EventHandler(this.dataGridView1_SelectionChanged);
             // 
             // RUO
             // 
@@ -87,6 +88,7 @@
             this.Modificar2.BackColor = System.Drawing.SystemColors.ButtonShadow;
             this.Modificar2.Font = new System.Drawing.Font("Tahoma", 11.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.Modificar2.ForeColor = System.Drawing.SystemColors.ControlText;
+            this.Modificar2.ImageAlign = System.Drawing.ContentAlignment.TopRight;
             this.Modificar2.Location = new System.Drawing.Point(118, 285);
             this.Modificar2.Name = "Modificar2";
             this.Modificar2.Size = new System.Drawing.Size(65, 18);
@@ -103,13 +105,13 @@
             this.Controls.Add(this.Modificar2);
             this.Controls.Add(this.agregarApp);
             this.Controls.Add(this.RUO);
-            this.Controls.Add(this.dataGridView1);
+            this.Controls.Add(this.Datos);
             this.Controls.Add(this.PictureboxPlantas);
             this.Name = "AppPlantasRuo";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.PictureboxPlantas)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.Datos)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -118,7 +120,7 @@
         #endregion
 
         private System.Windows.Forms.PictureBox PictureboxPlantas;
-        private System.Windows.Forms.DataGridView dataGridView1;
+        private System.Windows.Forms.DataGridView Datos;
         private System.Windows.Forms.Label RUO;
         private System.Windows.Forms.Label agregarApp;
         private System.Windows.Forms.Label Modificar2;

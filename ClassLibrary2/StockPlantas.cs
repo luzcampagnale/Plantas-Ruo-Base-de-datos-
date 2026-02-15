@@ -12,7 +12,7 @@ namespace NegocioPlantas
 {
     public class StockPlantas
     {
-        private object datos;
+      
 
         public List<EcoparquePlantasRuo> listar()
 
@@ -66,9 +66,10 @@ namespace NegocioPlantas
                     // Leemos la descripción del JOIN
                     aux.Tipo.Descripcion = (string)Lector["Descripcion"];
 
+                    aux.Tipo= new Elemento();
                     // Leemos el ID_Tipo para que el programa sepa qué categoría es
-                    aux.Tipo.Id = (int)Lector["ID_Tipo"];
-                    
+                    aux.Tipo.Id= (int)Lector["ID_Tipo"];
+
                     listado.Add(aux);
 
                 }
@@ -91,13 +92,12 @@ namespace NegocioPlantas
             try
             {
                 
-                datos.SetConsulta("INSERT INTO Plantas (Nombre, Origen,Estacion ,ID_Tipo,Cantidad) VALUES (@nombre, @origen, @estacion,@idTipo,@Cantidad)");
+                datos.SetConsulta("INSERT INTO Plantas (Nombre, Origen,Estacion ,ID_Tipo,Cantidad) VALUES (@nombre, @origen, @estacion,@ID_Tipo,@Cantidad)");
                 datos.setearParametro("@nombre", planta.Nombre);
                 datos.setearParametro("@origen", planta.Origen);
                 datos.setearParametro("@estacion", planta.Estacion);
-                datos.setearParametro("@idTipo", planta.Tipo.Id);
-
-                datos.setearParametro("@cantidad", planta.Cantidad);
+                datos.setearParametro("@ID_Tipo", planta.ID_Tipo);
+                datos.setearParametro("@Cantidad", planta.Cantidad);
 
                 datos.ejecutarAccion();
             }

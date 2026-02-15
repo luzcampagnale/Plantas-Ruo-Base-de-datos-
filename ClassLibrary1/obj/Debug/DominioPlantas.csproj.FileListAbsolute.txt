@@ -1,6 +1,0 @@
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary1\bin\Debug\ClassLibrary1.dll
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary1\bin\Debug\ClassLibrary1.pdb
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary1\obj\Debug\DominioPlantas.csproj.AssemblyReference.cache
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary1\obj\Debug\DominioPlantas.csproj.CoreCompileInputs.cache
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary1\obj\Debug\ClassLibrary1.dll
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary1\obj\Debug\ClassLibrary1.pdb

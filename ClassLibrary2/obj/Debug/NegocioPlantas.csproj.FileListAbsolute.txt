@@ -1,9 +1,0 @@
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\bin\Debug\ClassLibrary2.dll
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\bin\Debug\ClassLibrary2.pdb
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\bin\Debug\ClassLibrary1.dll
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\bin\Debug\ClassLibrary1.pdb
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\obj\Debug\NegocioPlantas.csproj.AssemblyReference.cache
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\obj\Debug\NegocioPlantas.csproj.CoreCompileInputs.cache
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\obj\Debug\NegocioP.F17D9289.Up2Date
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\obj\Debug\ClassLibrary2.dll
-C:\Users\crist\source\repos\basededatosRUO1\ClassLibrary2\obj\Debug\ClassLibrary2.pdb

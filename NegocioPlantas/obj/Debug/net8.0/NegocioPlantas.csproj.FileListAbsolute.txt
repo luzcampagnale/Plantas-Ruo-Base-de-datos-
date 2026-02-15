@@ -1,5 +1,0 @@
-C:\Users\crist\source\repos\basededatosRUO1\NegocioPlantas\obj\Debug\net8.0\NegocioPlantas.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\crist\source\repos\basededatosRUO1\NegocioPlantas\obj\Debug\net8.0\NegocioPlantas.AssemblyInfoInputs.cache
-C:\Users\crist\source\repos\basededatosRUO1\NegocioPlantas\obj\Debug\net8.0\NegocioPlantas.AssemblyInfo.cs
-C:\Users\crist\source\repos\basededatosRUO1\NegocioPlantas\obj\Debug\net8.0\NegocioPlantas.csproj.CoreCompileInputs.cache
-C:\Users\crist\source\repos\basededatosRUO1\NegocioPlantas\obj\Debug\net8.0\NegocioPlantas.csproj.AssemblyReference.cache

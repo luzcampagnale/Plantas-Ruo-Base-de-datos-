@@ -9,7 +9,7 @@ namespace DominioPlantas
 {
     public  class Elemento
     {
-        [DisplayName ("Descripción")]
+        [DisplayName("Descripción")]
         public string Descripcion { get; set; }
         public int  Id { get; set; }
 

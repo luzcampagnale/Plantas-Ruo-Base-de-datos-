@@ -17,7 +17,7 @@ namespace DominioPlantas
         public string Origen { get; set; }
         public string UrlImagen { get; set; }
         public int Cantidad { get; set; }
-
+        public int ID_Tipo { get; set; }
         // composicion
         public Elemento Tipo { get; set; }
         

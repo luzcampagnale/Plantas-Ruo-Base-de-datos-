@@ -46,25 +46,25 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="AgregarFormulario.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="AgregarFormulario.Designer.cs">
-      <DependentUpon>AgregarFormulario.cs</DependentUpon>
-    </Compile>
     <Compile Include="AppPlantasRuo.cs">
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="AppPlantasRuo.Designer.cs">
       <DependentUpon>AppPlantasRuo.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormularioPlantasRuo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormularioPlantasRuo.Designer.cs">
+      <DependentUpon>FormularioPlantasRuo.cs</DependentUpon>
+    </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <EmbeddedResource Include="AgregarFormulario.resx">
-      <DependentUpon>AgregarFormulario.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="AppPlantasRuo.resx">
       <DependentUpon>AppPlantasRuo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormularioPlantasRuo.resx">
+      <DependentUpon>FormularioPlantasRuo.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

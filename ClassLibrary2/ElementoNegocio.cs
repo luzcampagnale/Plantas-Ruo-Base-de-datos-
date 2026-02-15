@@ -1,19 +1,20 @@
 ﻿
-using DominioPlantas;
-using NegocioPlantas;
+
 using System;
 using System.Collections.Generic;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using NegocioPlantas;
+using DominioPlantas;
 
 
 namespace  NegocioPlantas
 {
     public class ElementoNegocio
     {
-        public List<Elemento> listar()
+        public List<Elemento> listarelementos()
         {
           
         List<Elemento> lista= new List<Elemento>();
@@ -22,6 +23,7 @@ namespace  NegocioPlantas
             {
                 datos.SetConsulta("Select ID, Descripcion  FROM Elementos");
                 datos.EjecutarLectura();
+
                 while (datos.Lector.Read())
                 {
                     Elemento aux = new Elemento();
