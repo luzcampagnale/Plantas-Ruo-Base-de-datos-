@@ -32,17 +32,18 @@ namespace WindowsFormsApp1
         {
               StockPlantas negocio = new StockPlantas();
             listados = negocio.listar();
-            Datos.DataSource = listados;
-            Datos.Columns["UrlImagen"].Visible = false;
-      
-   
+            datos.DataSource = listados;
+            datos.Columns["UrlImagen"].Visible = false;
+           
+            datos.AllowUserToAddRows = false;
+
             CargarImagen(listados[0].UrlImagen);
           
         }
 
         private void dataGridView1_SelectionChanged(object sender, EventArgs e)
         {
-            EcoparquePlantasRuo seleccionado = (EcoparquePlantasRuo)Datos.CurrentRow.DataBoundItem;
+            EcoparquePlantasRuo seleccionado = (EcoparquePlantasRuo)datos.CurrentRow.DataBoundItem;
             
 
             CargarImagen(seleccionado.UrlImagen);
@@ -72,15 +73,21 @@ namespace WindowsFormsApp1
             ImagenCargada();
         }
 
-        private void Modificar2_Click(object sender, EventArgs e)
+        public void Modificar2_Click(object sender, EventArgs e)
         {
             EcoparquePlantasRuo seleccionado;
-                seleccionado = (EcoparquePlantasRuo)Datos.CurrentRow.DataBoundItem;
+            seleccionado = (EcoparquePlantasRuo)datos.CurrentRow.DataBoundItem;
+
+            FormularioPlantasRuo modificar = new FormularioPlantasRuo(seleccionado);
+                        
+            modificar.ShowDialog();
+            ImagenCargada();
            
 
-            
-        
-             
+
+
+
+
 
         }
 

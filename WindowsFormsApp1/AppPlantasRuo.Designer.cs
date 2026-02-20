@@ -29,12 +29,12 @@
         private void InitializeComponent()
         {
             this.PictureboxPlantas = new System.Windows.Forms.PictureBox();
-            this.Datos = new System.Windows.Forms.DataGridView();
             this.RUO = new System.Windows.Forms.Label();
             this.agregarApp = new System.Windows.Forms.Label();
             this.Modificar2 = new System.Windows.Forms.Label();
+            this.datos = new System.Windows.Forms.DataGridView();
             ((System.ComponentModel.ISupportInitialize)(this.PictureboxPlantas)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.Datos)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.datos)).BeginInit();
             this.SuspendLayout();
             // 
             // PictureboxPlantas
@@ -45,19 +45,6 @@
             this.PictureboxPlantas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.PictureboxPlantas.TabIndex = 0;
             this.PictureboxPlantas.TabStop = false;
-            // 
-            // Datos
-            // 
-            this.Datos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.Datos.EditMode = System.Windows.Forms.DataGridViewEditMode.EditProgrammatically;
-            this.Datos.Location = new System.Drawing.Point(24, 113);
-            this.Datos.MultiSelect = false;
-            this.Datos.Name = "Datos";
-            this.Datos.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.Datos.Size = new System.Drawing.Size(409, 150);
-            this.Datos.TabIndex = 1;
-            this.Datos.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
-            this.Datos.SelectionChanged += new System.EventHandler(this.dataGridView1_SelectionChanged);
             // 
             // RUO
             // 
@@ -96,22 +83,30 @@
             this.Modificar2.Text = "Modificar";
             this.Modificar2.Click += new System.EventHandler(this.Modificar2_Click);
             // 
+            // datos
+            // 
+            this.datos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            this.datos.Location = new System.Drawing.Point(68, 113);
+            this.datos.Name = "datos";
+            this.datos.Size = new System.Drawing.Size(343, 150);
+            this.datos.TabIndex = 5;
+            // 
             // AppPlantasRuo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightGray;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(1183, 450);
+            this.Controls.Add(this.datos);
             this.Controls.Add(this.Modificar2);
             this.Controls.Add(this.agregarApp);
             this.Controls.Add(this.RUO);
-            this.Controls.Add(this.Datos);
             this.Controls.Add(this.PictureboxPlantas);
             this.Name = "AppPlantasRuo";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.PictureboxPlantas)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.Datos)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.datos)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -120,10 +115,10 @@
         #endregion
 
         private System.Windows.Forms.PictureBox PictureboxPlantas;
-        private System.Windows.Forms.DataGridView Datos;
         private System.Windows.Forms.Label RUO;
         private System.Windows.Forms.Label agregarApp;
         private System.Windows.Forms.Label Modificar2;
+        private System.Windows.Forms.DataGridView datos;
     }
 }
 

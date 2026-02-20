@@ -32,18 +32,20 @@
             this.estacion2 = new System.Windows.Forms.Label();
             this.origen3 = new System.Windows.Forms.Label();
             this.label4 = new System.Windows.Forms.Label();
-            this.textBox1 = new System.Windows.Forms.TextBox();
-            this.textBox2 = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
+            this.cajanombre1 = new System.Windows.Forms.TextBox();
+            this.cajaestacion2 = new System.Windows.Forms.TextBox();
+            this.cajaorigen3 = new System.Windows.Forms.TextBox();
             this.UrlImagen = new System.Windows.Forms.Label();
-            this.textBox4 = new System.Windows.Forms.TextBox();
+            this.imagenurl = new System.Windows.Forms.TextBox();
             this.Descripcion2 = new System.Windows.Forms.Label();
             this.cantidad6 = new System.Windows.Forms.Label();
             this.cantnum = new System.Windows.Forms.NumericUpDown();
             this.combotipo = new System.Windows.Forms.ComboBox();
             this.Aceptarboton = new System.Windows.Forms.Label();
             this.cancelarboton = new System.Windows.Forms.Label();
+            this.picturePlanta = new System.Windows.Forms.PictureBox();
             ((System.ComponentModel.ISupportInitialize)(this.cantnum)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picturePlanta)).BeginInit();
             this.SuspendLayout();
             // 
             // nombre1
@@ -86,26 +88,27 @@
             this.label4.TabIndex = 3;
             this.label4.Text = "RuoPlantas";
             // 
-            // textBox1
+            // cajanombre1
             // 
-            this.textBox1.Location = new System.Drawing.Point(158, 79);
-            this.textBox1.Name = "textBox1";
-            this.textBox1.Size = new System.Drawing.Size(120, 20);
-            this.textBox1.TabIndex = 4;
+            this.cajanombre1.Location = new System.Drawing.Point(158, 79);
+            this.cajanombre1.Name = "cajanombre1";
+            this.cajanombre1.Size = new System.Drawing.Size(120, 20);
+            this.cajanombre1.TabIndex = 4;
+            this.cajanombre1.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
-            // textBox2
+            // cajaestacion2
             // 
-            this.textBox2.Location = new System.Drawing.Point(158, 122);
-            this.textBox2.Name = "textBox2";
-            this.textBox2.Size = new System.Drawing.Size(120, 20);
-            this.textBox2.TabIndex = 5;
+            this.cajaestacion2.Location = new System.Drawing.Point(158, 122);
+            this.cajaestacion2.Name = "cajaestacion2";
+            this.cajaestacion2.Size = new System.Drawing.Size(120, 20);
+            this.cajaestacion2.TabIndex = 5;
             // 
-            // textBox3
+            // cajaorigen3
             // 
-            this.textBox3.Location = new System.Drawing.Point(158, 168);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(120, 20);
-            this.textBox3.TabIndex = 6;
+            this.cajaorigen3.Location = new System.Drawing.Point(158, 168);
+            this.cajaorigen3.Name = "cajaorigen3";
+            this.cajaorigen3.Size = new System.Drawing.Size(120, 20);
+            this.cajaorigen3.TabIndex = 6;
             // 
             // UrlImagen
             // 
@@ -117,12 +120,13 @@
             this.UrlImagen.TabIndex = 7;
             this.UrlImagen.Text = "Imagen Url";
             // 
-            // textBox4
+            // imagenurl
             // 
-            this.textBox4.Location = new System.Drawing.Point(158, 215);
-            this.textBox4.Name = "textBox4";
-            this.textBox4.Size = new System.Drawing.Size(120, 20);
-            this.textBox4.TabIndex = 8;
+            this.imagenurl.Location = new System.Drawing.Point(158, 215);
+            this.imagenurl.Name = "imagenurl";
+            this.imagenurl.Size = new System.Drawing.Size(120, 20);
+            this.imagenurl.TabIndex = 8;
+            this.imagenurl.Leave += new System.EventHandler(this.imagenurl_Leave);
             // 
             // Descripcion2
             // 
@@ -186,23 +190,34 @@
             this.cancelarboton.Text = "CANCELAR";
             this.cancelarboton.Click += new System.EventHandler(this.cancelarboton_Click);
             // 
+            // picturePlanta
+            // 
+            this.picturePlanta.Location = new System.Drawing.Point(367, 89);
+            this.picturePlanta.Name = "picturePlanta";
+            this.picturePlanta.Size = new System.Drawing.Size(333, 217);
+            this.picturePlanta.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.picturePlanta.TabIndex = 16;
+            this.picturePlanta.TabStop = false;
+            this.picturePlanta.Click += new System.EventHandler(this.picturePlanta_Click);
+            // 
             // FormularioPlantasRuo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.SystemColors.ScrollBar;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.picturePlanta);
             this.Controls.Add(this.cancelarboton);
             this.Controls.Add(this.Aceptarboton);
             this.Controls.Add(this.combotipo);
             this.Controls.Add(this.cantnum);
             this.Controls.Add(this.cantidad6);
             this.Controls.Add(this.Descripcion2);
-            this.Controls.Add(this.textBox4);
+            this.Controls.Add(this.imagenurl);
             this.Controls.Add(this.UrlImagen);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.textBox2);
-            this.Controls.Add(this.textBox1);
+            this.Controls.Add(this.cajaorigen3);
+            this.Controls.Add(this.cajaestacion2);
+            this.Controls.Add(this.cajanombre1);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.origen3);
             this.Controls.Add(this.estacion2);
@@ -211,6 +226,7 @@
             this.Text = "FormularioPlantasRuo";
             this.Load += new System.EventHandler(this.FormularioPlantasRuo_Load);
             ((System.ComponentModel.ISupportInitialize)(this.cantnum)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.picturePlanta)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -222,16 +238,17 @@
         private System.Windows.Forms.Label estacion2;
         private System.Windows.Forms.Label origen3;
         private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.TextBox textBox1;
-        private System.Windows.Forms.TextBox textBox2;
-        private System.Windows.Forms.TextBox textBox3;
+        private System.Windows.Forms.TextBox cajanombre1;
+        private System.Windows.Forms.TextBox cajaestacion2;
+        private System.Windows.Forms.TextBox cajaorigen3;
         private System.Windows.Forms.Label UrlImagen;
-        private System.Windows.Forms.TextBox textBox4;
+        private System.Windows.Forms.TextBox imagenurl;
         private System.Windows.Forms.Label Descripcion2;
         private System.Windows.Forms.Label cantidad6;
         private System.Windows.Forms.NumericUpDown cantnum;
         private System.Windows.Forms.ComboBox combotipo;
         private System.Windows.Forms.Label Aceptarboton;
         private System.Windows.Forms.Label cancelarboton;
+        private System.Windows.Forms.PictureBox picturePlanta;
     }
 }

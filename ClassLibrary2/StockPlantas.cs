@@ -27,7 +27,7 @@ namespace NegocioPlantas
                 conexion.ConnectionString = "server=.\\SQLEXPRESS; database= BaseRuoPlantas; integrated security=true;";
 
                 comando.CommandType = System.Data.CommandType.Text;
-                comando.CommandText = "SELECT P.Nombre, P.Origen, P.Estacion, P.UrlImagen, E.Descripcion, P.ID_Tipo,P.Cantidad FROM Plantas P  inner JOIN Elementos E ON P.ID_Tipo = E.ID;;";
+                comando.CommandText = "SELECT P.Nombre, P.Origen, P.Estacion, P.UrlImagen, E.Descripcion, P.ID_Tipo,P.Cantidad FROM Plantas P  inner JOIN Elementos E ON P.ID_Tipo = E.ID;";
                 comando.Connection = conexion;
 
                 conexion.Open();
@@ -62,14 +62,15 @@ namespace NegocioPlantas
                    if (!(Lector["Cantidad"] is DBNull))
                        aux.Cantidad = (int)Lector["Cantidad"];
 
+                  
+                    ////////////////////////////////////////////////
                     aux.Tipo = new Elemento();
                     // Leemos la descripción del JOIN
                     aux.Tipo.Descripcion = (string)Lector["Descripcion"];
-
-                    aux.Tipo= new Elemento();
                     // Leemos el ID_Tipo para que el programa sepa qué categoría es
                     aux.Tipo.Id= (int)Lector["ID_Tipo"];
-
+                    
+                    
                     listado.Add(aux);
 
                 }
@@ -96,7 +97,7 @@ namespace NegocioPlantas
                 datos.setearParametro("@nombre", planta.Nombre);
                 datos.setearParametro("@origen", planta.Origen);
                 datos.setearParametro("@estacion", planta.Estacion);
-                datos.setearParametro("@ID_Tipo", planta.ID_Tipo);
+                datos.setearParametro("@ID_Tipo", planta.Tipo.Id);
                 datos.setearParametro("@Cantidad", planta.Cantidad);
 
                 datos.ejecutarAccion();
