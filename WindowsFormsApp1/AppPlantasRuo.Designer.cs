@@ -38,6 +38,10 @@
             this.Modificar = new System.Windows.Forms.Button();
             this.Eliminartxt = new System.Windows.Forms.Button();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            this.comboBox1 = new System.Windows.Forms.ComboBox();
+            this.comboBox2 = new System.Windows.Forms.ComboBox();
+            this.textBox2 = new System.Windows.Forms.TextBox();
+            this.button2 = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.PictureboxPlantas)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.datos)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
@@ -45,7 +49,7 @@
             // 
             // PictureboxPlantas
             // 
-            this.PictureboxPlantas.Location = new System.Drawing.Point(508, 168);
+            this.PictureboxPlantas.Location = new System.Drawing.Point(553, 158);
             this.PictureboxPlantas.Name = "PictureboxPlantas";
             this.PictureboxPlantas.Size = new System.Drawing.Size(265, 165);
             this.PictureboxPlantas.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -68,7 +72,7 @@
             // datos
             // 
             this.datos.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.datos.Location = new System.Drawing.Point(92, 168);
+            this.datos.Location = new System.Drawing.Point(137, 158);
             this.datos.Name = "datos";
             this.datos.Size = new System.Drawing.Size(410, 165);
             this.datos.TabIndex = 5;
@@ -81,7 +85,7 @@
             this.filtrotxt.FlatStyle = System.Windows.Forms.FlatStyle.Popup;
             this.filtrotxt.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.filtrotxt.ForeColor = System.Drawing.Color.ForestGreen;
-            this.filtrotxt.Location = new System.Drawing.Point(79, 137);
+            this.filtrotxt.Location = new System.Drawing.Point(81, 125);
             this.filtrotxt.Name = "filtrotxt";
             this.filtrotxt.Size = new System.Drawing.Size(49, 21);
             this.filtrotxt.TabIndex = 8;
@@ -89,7 +93,7 @@
             // 
             // textBox1
             // 
-            this.textBox1.Location = new System.Drawing.Point(134, 137);
+            this.textBox1.Location = new System.Drawing.Point(136, 125);
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(354, 20);
             this.textBox1.TabIndex = 9;
@@ -98,7 +102,7 @@
             // button1
             // 
             this.button1.ForeColor = System.Drawing.Color.ForestGreen;
-            this.button1.Location = new System.Drawing.Point(494, 134);
+            this.button1.Location = new System.Drawing.Point(496, 122);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(75, 23);
             this.button1.TabIndex = 10;
@@ -107,7 +111,7 @@
             // 
             // Aceptartxt
             // 
-            this.Aceptartxt.Location = new System.Drawing.Point(113, 347);
+            this.Aceptartxt.Location = new System.Drawing.Point(224, 387);
             this.Aceptartxt.Name = "Aceptartxt";
             this.Aceptartxt.Size = new System.Drawing.Size(75, 28);
             this.Aceptartxt.TabIndex = 17;
@@ -117,7 +121,7 @@
             // 
             // Modificar
             // 
-            this.Modificar.Location = new System.Drawing.Point(210, 347);
+            this.Modificar.Location = new System.Drawing.Point(321, 387);
             this.Modificar.Name = "Modificar";
             this.Modificar.Size = new System.Drawing.Size(75, 28);
             this.Modificar.TabIndex = 18;
@@ -127,7 +131,7 @@
             // 
             // Eliminartxt
             // 
-            this.Eliminartxt.Location = new System.Drawing.Point(309, 347);
+            this.Eliminartxt.Location = new System.Drawing.Point(420, 387);
             this.Eliminartxt.Name = "Eliminartxt";
             this.Eliminartxt.Size = new System.Drawing.Size(75, 28);
             this.Eliminartxt.TabIndex = 19;
@@ -145,12 +149,49 @@
             this.pictureBox1.TabIndex = 20;
             this.pictureBox1.TabStop = false;
             // 
+            // comboBox1
+            // 
+            this.comboBox1.FormattingEnabled = true;
+            this.comboBox1.Location = new System.Drawing.Point(133, 336);
+            this.comboBox1.Name = "comboBox1";
+            this.comboBox1.Size = new System.Drawing.Size(106, 21);
+            this.comboBox1.TabIndex = 21;
+            // 
+            // comboBox2
+            // 
+            this.comboBox2.FormattingEnabled = true;
+            this.comboBox2.Location = new System.Drawing.Point(245, 336);
+            this.comboBox2.Name = "comboBox2";
+            this.comboBox2.Size = new System.Drawing.Size(93, 21);
+            this.comboBox2.TabIndex = 22;
+            // 
+            // textBox2
+            // 
+            this.textBox2.Location = new System.Drawing.Point(344, 336);
+            this.textBox2.Name = "textBox2";
+            this.textBox2.Size = new System.Drawing.Size(354, 20);
+            this.textBox2.TabIndex = 23;
+            // 
+            // button2
+            // 
+            this.button2.ForeColor = System.Drawing.Color.ForestGreen;
+            this.button2.Location = new System.Drawing.Point(704, 336);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(75, 23);
+            this.button2.TabIndex = 24;
+            this.button2.Text = "Buscar";
+            this.button2.UseVisualStyleBackColor = true;
+            // 
             // AppPlantasRuo
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(1183, 450);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.textBox2);
+            this.Controls.Add(this.comboBox2);
+            this.Controls.Add(this.comboBox1);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.Eliminartxt);
             this.Controls.Add(this.Modificar);
@@ -185,6 +226,10 @@
         private System.Windows.Forms.Button Modificar;
         private System.Windows.Forms.Button Eliminartxt;
         private System.Windows.Forms.PictureBox pictureBox1;
+        private System.Windows.Forms.ComboBox comboBox1;
+        private System.Windows.Forms.ComboBox comboBox2;
+        private System.Windows.Forms.TextBox textBox2;
+        private System.Windows.Forms.Button button2;
     }
 }
 

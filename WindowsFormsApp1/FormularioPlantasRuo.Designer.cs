@@ -183,6 +183,7 @@
             this.combotipo.Name = "combotipo";
             this.combotipo.Size = new System.Drawing.Size(121, 21);
             this.combotipo.TabIndex = 13;
+            this.combotipo.SelectedIndexChanged += new System.EventHandler(this.combotipo_SelectedIndexChanged);
             // 
             // picturePlanta
             // 

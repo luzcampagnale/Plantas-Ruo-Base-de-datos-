@@ -180,7 +180,10 @@ namespace WindowsFormsApp1
 
         }
 
-        
+        private void combotipo_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
+        }
     }
     }
 
